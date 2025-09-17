@@ -1,0 +1,121 @@
+body {
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}
+
+.header {
+  background-image: url("img/main.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.description {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.description button:hover {
+  border: 1px solid #fff;
+  background: #fff;
+  color: #000;
+}
+
+.carousel-caption {
+  background: rgba(255, 255, 255, 0.7);
+  max-width: 50%;
+  margin: 0 auto;
+}
+
+.features .btn:hover {
+  background-color: #333;
+  border: 1px solid #333;
+  color: #fff;
+}
+
+body.light-theme {
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light-theme .description h1 {
+  color: #388e3c !important;
+}
+
+body.light-theme .description p {
+  color: #333 !important;
+}
+
+body.light-theme .description button:hover {
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+}
+
+body.light-theme .overlay {
+  background: rgba(255, 255, 255, 0.4) !important;
+}
+
+.carousel-inner img {
+  max-height: 400px;
+  max-width: 60%;
+  object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 0.5;
+}
+
+.carousel-control-prev {
+  left: -5%;
+}
+
+.carousel-control-next {
+  right: -5%;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 1;
+}
+
+.form-check.form-switch {
+  margin-left: 15px;
+}
+
+body.light-theme .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+body.light-theme .carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+}
+
+body.light-theme .carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+.form-control::placeholder {
+  color: #bbb;
+  opacity: 1;
+}
+
+body.light-theme .form-control::placeholder {
+  color: #6c757d;
+  opacity: 1;
+}

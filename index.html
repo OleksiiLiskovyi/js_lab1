@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Чудеса Тварин</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-dark text-light">
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Чудеса Тварин</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#main-navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="main-navigation"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Головна</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Про нас</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Контакти</a>
+            </li>
+          </ul>
+          <div class="form-check form-switch text-light ms-3">
+            <input class="form-check-input" type="checkbox" id="themeToggle" />
+            <label class="form-check-label" for="themeToggle">Світла тема</label>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="overlay"></div>
+      <div class="description text-center">
+        <h1 class="text-success">Ласкаво просимо до Чудес Тварин!</h1>
+        <p class="fs-4 lh-base">
+          Відкрийте для себе захоплюючі факти про царство тварин та досліджуйте
+          дику сторону природи.
+        </p>
+        <button class="btn btn-success btn-lg">Дізнатися більше!</button>
+      </div>
+    </header>
+
+    <div class="container features py-5">
+      <div id="animalCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#animalCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#animalCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#animalCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/otter.jpg" class="d-block mx-auto" alt="Видра" />
+            <div class="carousel-caption d-none d-md-block text-dark text-center p-2 rounded">
+              <h5>Видри</h5>
+              <p>
+                Видри тримаються за руки під час сну, щоб не відпливти один від
+                одного.<card data-id="ff9703" data-type="citation_card"></card>
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/flamingo.jpg" class="d-block mx-auto" alt="Фламінго" />
+            <div class="carousel-caption d-none d-md-block text-dark text-center p-2 rounded">
+              <h5>Фламінго</h5>
+              <p>
+                Фламінго народжуються сірими, а їх пір'я стає рожевим завдяки
+                дієті.<card data-id="bd843d" data-type="citation_card"></card>
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/hummingbird.jpg" class="d-block mx-auto" alt="Колібрі" />
+            <div class="carousel-caption d-none d-md-block text-dark text-center p-2 rounded">
+              <h5>Колібрі</h5>
+              <p>
+                Колібрі — єдині відомі птахи, які можуть літати назад.<card
+                  data-id="fad564"
+                  data-type="citation_card"
+                ></card>
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#animalCarousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Попередній</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#animalCarousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Наступний</span>
+        </button>
+      </div>
+      <div class="row mt-5">
+        <div class="col-12">
+          <h3>Зв'яжіться з нами!</h3>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control rounded-0 bg-dark text-light border-success" placeholder="Ім'я" />
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control rounded-0 bg-dark text-light border-success" placeholder="Адреса електронної пошти" />
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control rounded-0 bg-dark text-light border-success" rows="4" placeholder="Повідомлення"></textarea>
+            </div>
+            <input type="submit" class="btn btn-success mt-3" value="Надіслати" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer class="page-footer bg-dark text-light py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 col-md-8 col-sm-12">
+            <h6 class="text-uppercase font-weight-bold">
+              Додаткова інформація
+            </h6>
+            <p>
+              Дізнайтеся більше про тварин та їхні середовища існування.
+              Поділіться з нами власними історіями про тварин!
+            </p>
+            <p>
+              Приєднуйтесь до нашої спільноти, щоб бути в курсі зусиль із
+              збереження дикої природи.
+            </p>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-12">
+            <h6 class="text-uppercase font-weight-bold">Контакти</h6>
+            <p>
+              Центр дикої природи, Долина природи<br />info@animalwonders.com<br />+1
+              234 567 88<br />+1 234 567 89
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      const themeToggle = document.getElementById("themeToggle");
+      const body = document.body;
+
+      themeToggle.addEventListener("change", () => {
+        body.classList.toggle("light-theme", themeToggle.checked);
+        if (themeToggle.checked) {
+          body.classList.remove("bg-dark", "text-light");
+          body.classList.add("bg-light", "text-dark");
+          document.querySelector(".navbar").classList.remove("navbar-dark", "bg-dark");
+          document.querySelector(".navbar").classList.add("navbar-light", "bg-light");
+          document.querySelector(".form-check").classList.remove("text-light");
+          document.querySelector(".form-check").classList.add("text-dark");
+          document.querySelector(".page-footer").classList.remove("bg-dark", "text-light");
+          document.querySelector(".page-footer").classList.add("bg-light", "text-dark");
+          document.querySelectorAll(".form-control").forEach(input => {
+            input.classList.remove("bg-dark", "text-light");
+            input.classList.add("bg-light", "text-dark");
+          });
+        } else {
+          body.classList.remove("bg-light", "text-dark");
+          body.classList.add("bg-dark", "text-light");
+          document.querySelector(".navbar").classList.remove("navbar-light", "bg-light");
+          document.querySelector(".navbar").classList.add("navbar-dark", "bg-dark");
+          document.querySelector(".form-check").classList.remove("text-dark");
+          document.querySelector(".form-check").classList.add("text-light");
+          document.querySelector(".page-footer").classList.remove("bg-light", "text-dark");
+          document.querySelector(".page-footer").classList.add("bg-dark", "text-light");
+          document.querySelectorAll(".form-control").forEach(input => {
+            input.classList.remove("bg-light", "text-dark");
+            input.classList.add("bg-dark", "text-light");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
